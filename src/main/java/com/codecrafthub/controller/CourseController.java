@@ -25,6 +25,7 @@ import java.util.Map;
  */
 @RestController
 @RequestMapping("/api/courses")
+@CrossOrigin(origins = "http://localhost:63342")
 public class CourseController {
     private final CourseService courseService;
 
